@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhanu Sri Avuthu - Web Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        .section {
+            padding: 6rem 1rem;
+        }
+        @media (min-width: 640px) {
+            .section {
+                padding: 6rem 2rem;
+            }
+        }
+        .active-nav {
+            color: #0ea5e9; /* sky-500 */
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-xl font-bold tracking-tight text-slate-800">Bhanu Sri</a>
+                </div>
+                <div class="hidden md:block">
+                    <nav class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-sky-500 transition-colors">Home</a>
+                        <a href="#about" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-sky-500 transition-colors">About</a>
+                        <a href="#skills" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-sky-500 transition-colors">Skills</a>
+                        <a href="#projects" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-sky-500 transition-colors">Projects</a>
+                        <a href="#contact" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-sky-500 transition-colors">Contact</a>
+                    </nav>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-slate-500 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-sky-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                        <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu, show/hide based on menu state. -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-sky-500 transition-colors">Home</a>
+                <a href="#about" class="nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-sky-500 transition-colors">About</a>
+                <a href="#skills" class="nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-sky-500 transition-colors">Skills</a>
+                <a href="#projects" class="nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-sky-500 transition-colors">Projects</a>
+                <a href="#contact" class="nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-sky-500 transition-colors">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section bg-white pt-24 md:pt-32">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                    <div class="md:w-1/2 text-center md:text-left">
+                        <h1 class="text-4xl lg:text-5xl font-bold text-slate-800 leading-tight">
+                            Hi, Avuthu Bhanu Sri
+                        </h1>
+                        <p class="text-xl lg:text-2xl text-sky-600 font-semibold mt-2">Aspiring Web Developer</p>
+                        <p class="mt-4 max-w-xl text-lg text-slate-600">
+                            I build responsive, user-friendly, and efficient web applications. Eager to apply my skills and passion for development in a professional internship role.
+                        </p>
+                        <div class="mt-8 flex justify-center md:justify-start gap-4">
+                            <a href="#projects" class="inline-block bg-sky-500 text-white font-semibold px-6 py-3 rounded-lg shadow-md hover:bg-sky-600 transition-transform transform hover:scale-105">View My Work</a>
+                            <a href="#contact" class="inline-block bg-white text-slate-700 font-semibold px-6 py-3 rounded-lg shadow-md ring-1 ring-slate-200 hover:bg-slate-100 transition-transform transform hover:scale-105">Get In Touch</a>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-slate-800">About Me</h2>
+                    <p class="mt-2 text-lg text-slate-500">A little bit about my journey</p>
+                </div>
+                <div class="mt-12 max-w-4xl mx-auto grid md:grid-cols-5 gap-8 items-center">
+                    <div class="md:col-span-2">
+                        <img src="https://placehold.co/600x600/e2e8f0/64748b?text=My+journey" alt="Coding Setup" class="rounded-lg shadow-lg w-full">
+                    </div>
+                    <div class="md:col-span-3">
+                        <p class="text-lg mb-4">
+                            Hello! I'm a computer science student with a deep passion for web development. My journey started with a simple "Hello, World!" in HTML and has grown into a love for crafting elegant and functional digital experiences.
+                        </p>
+                        <p class="text-lg mb-4">
+                            I thrive on solving problems and learning new technologies. I'm proficient in the MERN stack and always excited to expand my toolkit. My goal is to contribute to meaningful projects, collaborate with talented teams, and grow into a skilled full-stack developer.
+                        </p>
+                        <p class="text-lg">
+                            When I'm not coding, you can find me exploring new hiking trails, reading tech blogs, or contributing to open-source projects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-slate-800">Technical Skills</h2>
+                    <p class="mt-2 text-lg text-slate-500">Technologies I work with</p>
+                </div>
+                <div class="mt-12 max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                        <p class="mt-2 font-semibold">HTML5</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h8a2 2 0 002-2v-4a2 2 0 00-2-2h-8a2 2 0 00-2 2v4a2 2 0 002 2z"/></svg>
+                        <p class="mt-2 font-semibold">CSS3</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                        <p class="mt-2 font-semibold">JavaScript</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M12 6V4m0 16v-2M8 8l-2-2m10 0l2-2m-2 10l2 2m-10 0l-2 2"/></svg>
+                        <p class="mt-2 font-semibold">React</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2m6 6h2M3 11h2m16 0a9 9 0 01-18 0h18z"/></svg>
+                        <p class="mt-2 font-semibold">Node.js</p>
+                    </div>
+                     <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+                        <p class="mt-2 font-semibold">Express.js</p>
+                    </div>
+                     <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.25278C12 6.25278 6.75 3 3.75 3C3.75 3 3.75 18.75 12 21.75C20.25 18.75 20.25 3 20.25 3C17.25 3 12 6.25278 12 6.25278Z" stroke="currentColor"/><path d="M12 6V22" stroke="currentColor"/></svg>
+                        <p class="mt-2 font-semibold">MongoDB</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                         <svg class="h-12 w-12 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4M4 7s8 5 8 5s8-5 8-5 M12 12v9"/></svg>
+                        <p class="mt-2 font-semibold">PostgreSQL</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-slate-800" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                        <p class="mt-2 font-semibold">Git & GitHub</p>
+                    </div>
+                    <!-- Skill Item -->
+                    <div class="flex flex-col items-center p-4 bg-slate-50 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                        <svg class="h-12 w-12 text-sky-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 11c0 3.517-1.009 6.78-2.67 9.395M12 11c4.887 0 8.44-4.25 8.5-9.5C20.5 1.202 16.833 0 12 0S3.5 1.202 3.5 1.5C3.56 6.75 7.113 11 12 11z"/></svg>
+                        <p class="mt-2 font-semibold">Tailwind CSS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-slate-800">Projects</h2>
+                    <p class="mt-2 text-lg text-slate-500">Some of my recent work</p>
+                </div>
+                <div class="mt-12 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Project Card 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col group">
+                        <img src="https://placehold.co/600x400/38bdf8/ffffff?text=E-commerce+Site" alt="E-commerce Site" class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-semibold text-slate-800">E-commerce Platform</h3>
+                            <p class="mt-2 text-slate-600 flex-grow">A full-featured e-commerce site built with the MERN stack. Includes product listings, shopping cart, user authentication, and a Stripe payment integration.</p>
+                            <div class="mt-4">
+                                <span class="inline-block bg-sky-100 text-sky-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">React</span>
+                                <span class="inline-block bg-green-100 text-green-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">Node.js</span>
+                                <span class="inline-block bg-gray-100 text-gray-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">MongoDB</span>
+                            </div>
+                            <div class="mt-6 flex gap-4">
+                                <a href="#" class="flex-1 text-center bg-slate-100 text-slate-700 font-semibold px-4 py-2 rounded-md hover:bg-slate-200 transition-colors">Live Demo</a>
+                                <a href="#" class="flex-1 text-center bg-slate-800 text-white font-semibold px-4 py-2 rounded-md hover:bg-slate-900 transition-colors">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col group">
+                        <img src="https://placehold.co/600x400/fb923c/ffffff?text=Event+Management" alt="Event Management" class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-semibold text-slate-800">Event Management webpage</h3>
+                            <p class="mt-2 text-slate-600 flex-grow">A responsive event management application  Designed and Developed to organize the events effectively and impressively. Built with React and utilizing Firebase for real-time data synchronization.</p>
+                             <div class="mt-4">
+                                <span class="inline-block bg-sky-100 text-sky-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">React</span>
+                                <span class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">Firebase</span>
+                                <span class="inline-block bg-indigo-100 text-indigo-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">Tailwind CSS</span>
+                            </div>
+                            <div class="mt-6 flex gap-4">
+                                <a href="#" class="flex-1 text-center bg-slate-100 text-slate-700 font-semibold px-4 py-2 rounded-md hover:bg-slate-200 transition-colors">Live Demo</a>
+                                <a href="#" class="flex-1 text-center bg-slate-800 text-white font-semibold px-4 py-2 rounded-md hover:bg-slate-900 transition-colors">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col group">
+                        <img src="https://placehold.co/600x400/4ade80/ffffff?text=Digital+Clock" alt="Digital Clock" class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-semibold text-slate-800">Digital Clock</h3>
+                            <p class="mt-2 text-slate-600 flex-grow">A simple and clean digital clock was developed. Display current time hours, minutes and seconds updates on real-time 
+using javascript set interval functions..</p>
+                             <div class="mt-4">
+                                <span class="inline-block bg-yellow-100 text-yellow-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">JavaScript</span>
+                                <span class="inline-block bg-red-100 text-red-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">API</span>
+                                <span class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">CSS3</span>
+                            </div>
+                            <div class="mt-6 flex gap-4">
+                                <a href="#" class="flex-1 text-center bg-slate-100 text-slate-700 font-semibold px-4 py-2 rounded-md hover:bg-slate-200 transition-colors">Live Demo</a>
+                                <a href="#" class="flex-1 text-center bg-slate-800 text-white font-semibold px-4 py-2 rounded-md hover:bg-slate-900 transition-colors">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-slate-800">Contact Me</h2>
+                    <p class="mt-2 text-lg text-slate-500">I'd love to hear from you!</p>
+                </div>
+                <div class="mt-12 max-w-2xl mx-auto">
+                    <div class="bg-slate-50 p-8 rounded-lg shadow-md">
+                        <form action="#" method="POST">
+                            <div class="grid grid-cols-1 gap-y-6">
+                                <div>
+                                    <label for="full-name" class="sr-only">Full name</label>
+                                    <input type="text" name="full-name" id="full-name" autocomplete="name" class="block w-full shadow-sm py-3 px-4 placeholder-slate-500 focus:ring-sky-500 focus:border-sky-500 border-slate-300 rounded-md" placeholder="Full name">
+                                </div>
+                                <div>
+                                    <label for="email" class="sr-only">Email</label>
+                                    <input id="email" name="email" type="email" autocomplete="email" class="block w-full shadow-sm py-3 px-4 placeholder-slate-500 focus:ring-sky-500 focus:border-sky-500 border-slate-300 rounded-md" placeholder="Email">
+                                </div>
+                                <div>
+                                    <label for="message" class="sr-only">Message</label>
+                                    <textarea id="message" name="message" rows="4" class="block w-full shadow-sm py-3 px-4 placeholder-slate-500 focus:ring-sky-500 focus:border-sky-500 border border-slate-300 rounded-md" placeholder="Message"></textarea>
+                                </div>
+                                <div>
+                                    <button type="submit" class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-sky-500 hover:bg-sky-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-sky-500">
+                                        Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="mt-8 text-center flex justify-center space-x-6">
+                        <a href="mailto:your.email@example.com" class="text-slate-500 hover:text-slate-800">
+                            <span class="sr-only">Email</span>
+                            <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </a>
+                        <a href="#" class="text-slate-500 hover:text-slate-800">
+                            <span class="sr-only">GitHub</span>
+                             <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.492.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"/></svg>
+                        </a>
+                        <a href="#" class="text-slate-500 hover:text-slate-800">
+                            <span class="sr-only">LinkedIn</span>
+                            <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white">
+        <div class="container mx-auto py-6 px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Bhanu Sri. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuSVGs = mobileMenuButton.querySelectorAll('svg');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenuSVGs.forEach(svg => svg.classList.toggle('hidden'));
+        });
+        
+        // Close mobile menu when a link is clicked
+        const mobileNavLinks = mobileMenu.querySelectorAll('a');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuSVGs[0].classList.remove('hidden');
+                mobileMenuSVGs[1].classList.add('hidden');
+            });
+        });
+
+        // Active Navigation Link on Scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const header = document.getElementById('header');
+        
+        const observerOptions = {
+            root: null,
+            rootMargin: `-${header.offsetHeight}px 0px 0px 0px`,
+            threshold: 0.4
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('active-nav');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active-nav');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+    </script>
+
+</body>
+</html>
